@@ -1,0 +1,463 @@
+{
+  "SchemaVersion": 1,
+  "Optional": true,
+  "Tabs": [
+    {
+      "TabName": "Time of Day",
+      "TabId": "time_of_day",
+      "Sections": [
+        {
+          "SectionId": "cycle",
+          "SectionName": "Day Cycle",
+          "Settings": [
+            {
+              "Id": "a1nm_enabled",
+              "Name": "Enable Act 1 Weather System",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Turns the day cycle and the weather on. When off, every area shows the game's own lighting."
+            },
+            {
+              "Id": "a1ws_time_passes",
+              "Name": "Let time pass",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "When on, each part of the day lasts as long as set below and then moves on to the next. When off, the time of day stays where it is until you change it."
+            },
+            {
+              "Id": "a1ws_lighter_shadows",
+              "Name": "Lighter shadows",
+              "Type": "checkbox",
+              "Default": false,
+              "Description": "Brightens the shade under trees, buildings and rocks during dawn, morning, afternoon and evening, for players who prefer shadows that are never close to black."
+            },
+            {
+              "Id": "a1ws_dim_evening_moon",
+              "Name": "Dimmer evening moon",
+              "Type": "checkbox",
+              "Default": false,
+              "Description": "Makes the moon's light in the Evening about a third dimmer. Off keeps it as bright as it is now."
+            },
+            {
+              "Id": "a1ws_short_rest_advances",
+              "Name": "Short rest moves time on",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Each short rest moves the day on to the next part (for example from morning to day)."
+            },
+            {
+              "Id": "a1ws_long_rest_dawn",
+              "Name": "Long rest ends at dawn",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "After a long rest the day always starts again at dawn."
+            },
+            {
+              "Id": "a1ws_night_obscurity",
+              "Name": "Night darkness hides people",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "At Night, Deep Night and Deepest Night, anyone in shade is Heavily Obscured and anyone in open ground is Lightly Obscured, like Act 1 Night Mode. Torches and other light sources still reveal people near them."
+            }
+          ]
+        },
+        {
+          "SectionId": "set_time",
+          "SectionName": "Set the Time Now",
+          "Settings": [
+            {
+              "Id": "a1ws_set_dawn",
+              "Name": "Set Dawn",
+              "Type": "event_button",
+              "Description": "Cool blue light before sunrise. The stars fade and the moon sets in the west. The day carries on from here."
+            },
+            {
+              "Id": "a1ws_set_morning",
+              "Name": "Set Morning",
+              "Type": "event_button",
+              "Description": "A golden sky with a huge pale-gold moon going down while a low warm sun rises. The day carries on from here."
+            },
+            {
+              "Id": "a1ws_set_day",
+              "Name": "Set Day",
+              "Type": "event_button",
+              "Description": "The game's own daylight, exactly as Larian made it. The day carries on from here."
+            },
+            {
+              "Id": "a1ws_set_afternoon",
+              "Name": "Set Afternoon",
+              "Type": "event_button",
+              "Description": "A lower, warmer and slightly dimmer sun with longer shadows. The day carries on from here."
+            },
+            {
+              "Id": "a1ws_set_evening",
+              "Name": "Set Evening",
+              "Type": "event_button",
+              "Description": "Sunset: the sun on the horizon, an orange sky, the first stars and the moon rising. The day carries on from here."
+            },
+            {
+              "Id": "a1ws_set_night",
+              "Name": "Set Night",
+              "Type": "event_button",
+              "Description": "Act 1 Night Mode: a dark blue night under the big moon. The day carries on from here."
+            },
+            {
+              "Id": "a1ws_set_deep",
+              "Name": "Set Deep Night",
+              "Type": "event_button",
+              "Description": "Act 3 Night Mode darkness under the big moon. The day carries on from here."
+            },
+            {
+              "Id": "a1ws_set_deepest",
+              "Name": "Set Deepest Night",
+              "Type": "event_button",
+              "Description": "The darkest hour: a near-black sky with the Earth overhead and low dark mist. The day carries on from here."
+            }
+          ]
+        },
+        {
+          "SectionId": "lengths",
+          "SectionName": "How Long Each Part Lasts (in minutes, 0 = skip)",
+          "Settings": [
+            {
+              "Id": "a1ws_len_dawn",
+              "Name": "Dawn (minutes)",
+              "Type": "slider_int",
+              "Default": 5,
+              "Description": "Minutes of play (not turns or seconds) that dawn lasts before the next part of the day begins. 0 skips it.",
+              "Options": {
+                "Min": 0,
+                "Max": 180
+              }
+            },
+            {
+              "Id": "a1ws_len_morning",
+              "Name": "Morning (minutes)",
+              "Type": "slider_int",
+              "Default": 10,
+              "Description": "Minutes of play (not turns or seconds) that morning lasts before the next part of the day begins. 0 skips it.",
+              "Options": {
+                "Min": 0,
+                "Max": 180
+              }
+            },
+            {
+              "Id": "a1ws_len_day",
+              "Name": "Day (minutes)",
+              "Type": "slider_int",
+              "Default": 20,
+              "Description": "Minutes of play (not turns or seconds) that day lasts before the next part of the day begins. 0 skips it.",
+              "Options": {
+                "Min": 0,
+                "Max": 180
+              }
+            },
+            {
+              "Id": "a1ws_len_afternoon",
+              "Name": "Afternoon (minutes)",
+              "Type": "slider_int",
+              "Default": 15,
+              "Description": "Minutes of play (not turns or seconds) that afternoon lasts before the next part of the day begins. 0 skips it.",
+              "Options": {
+                "Min": 0,
+                "Max": 180
+              }
+            },
+            {
+              "Id": "a1ws_len_evening",
+              "Name": "Evening (minutes)",
+              "Type": "slider_int",
+              "Default": 10,
+              "Description": "Minutes of play (not turns or seconds) that evening lasts before the next part of the day begins. 0 skips it.",
+              "Options": {
+                "Min": 0,
+                "Max": 180
+              }
+            },
+            {
+              "Id": "a1ws_len_night",
+              "Name": "Night (minutes)",
+              "Type": "slider_int",
+              "Default": 15,
+              "Description": "Minutes of play (not turns or seconds) that night lasts before the next part of the day begins. 0 skips it.",
+              "Options": {
+                "Min": 0,
+                "Max": 180
+              }
+            },
+            {
+              "Id": "a1ws_len_deep",
+              "Name": "Deep Night (minutes)",
+              "Type": "slider_int",
+              "Default": 10,
+              "Description": "Minutes of play (not turns or seconds) that deep night lasts before the next part of the day begins. 0 skips it.",
+              "Options": {
+                "Min": 0,
+                "Max": 180
+              }
+            },
+            {
+              "Id": "a1ws_len_deepest",
+              "Name": "Deepest Night (minutes)",
+              "Type": "slider_int",
+              "Default": 5,
+              "Description": "Minutes of play (not turns or seconds) that deepest night lasts before the next part of the day begins. 0 skips it.",
+              "Options": {
+                "Min": 0,
+                "Max": 180
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "TabName": "Weather",
+      "TabId": "weather",
+      "Sections": [
+        {
+          "SectionId": "climate",
+          "SectionName": "Climate",
+          "Settings": [
+            {
+              "Id": "a1ws_climate",
+              "Name": "Climate",
+              "Type": "enum",
+              "Default": "Temperate",
+              "Description": "How the weather changes on its own. Manual only: the weather stays as you set it. Mild: mostly clear. Temperate: a mix of everything. Rainy: frequent rain. Stormy: frequent heavy rain and storms. Misty: frequent mist and fog. Mist and fog are likelier around dawn and evening.",
+              "Options": {
+                "Choices": [
+                  "Manual only",
+                  "Mild",
+                  "Temperate",
+                  "Rainy",
+                  "Stormy",
+                  "Misty"
+                ]
+              }
+            },
+            {
+              "Id": "a1ws_weather_min",
+              "Name": "Shortest weather (minutes)",
+              "Type": "slider_int",
+              "Default": 6,
+              "Description": "Minutes of play (not turns or seconds): the shortest time a weather lasts before the climate picks the next one.",
+              "Options": {
+                "Min": 1,
+                "Max": 120
+              }
+            },
+            {
+              "Id": "a1ws_weather_max",
+              "Name": "Longest weather (minutes)",
+              "Type": "slider_int",
+              "Default": 18,
+              "Description": "Minutes of play (not turns or seconds): the longest time a weather lasts before the climate picks the next one.",
+              "Options": {
+                "Min": 1,
+                "Max": 240
+              }
+            }
+          ]
+        },
+        {
+          "SectionId": "set_weather",
+          "SectionName": "Set the Weather Now",
+          "Settings": [
+            {
+              "Id": "a1ws_wx_clear",
+              "Name": "Set Clear",
+              "Type": "event_button",
+              "Description": "Clear skies. Lasts one weather spell, then the climate takes over (it stays put on Manual only)."
+            },
+            {
+              "Id": "a1ws_wx_overcast",
+              "Name": "Set Overcast",
+              "Type": "event_button",
+              "Description": "Thick grey cloud, soft light and no hard shadows. Lasts one weather spell, then the climate takes over (it stays put on Manual only)."
+            },
+            {
+              "Id": "a1ws_wx_drizzle",
+              "Name": "Set Drizzle",
+              "Type": "event_button",
+              "Description": "Light rain. Lasts one weather spell, then the climate takes over (it stays put on Manual only)."
+            },
+            {
+              "Id": "a1ws_wx_rain",
+              "Name": "Set Rain",
+              "Type": "event_button",
+              "Description": "Steady rain under heavy cloud. Lasts one weather spell, then the climate takes over (it stays put on Manual only)."
+            },
+            {
+              "Id": "a1ws_wx_heavy_rain",
+              "Name": "Set Heavy Rain",
+              "Type": "event_button",
+              "Description": "A downpour with strong wind. Lasts one weather spell, then the climate takes over (it stays put on Manual only)."
+            },
+            {
+              "Id": "a1ws_wx_storm",
+              "Name": "Set Storm",
+              "Type": "event_button",
+              "Description": "Heavy rain, gale-force wind, lightning and thunder. Lasts one weather spell, then the climate takes over (it stays put on Manual only)."
+            },
+            {
+              "Id": "a1ws_wx_mist",
+              "Name": "Set Mist",
+              "Type": "event_button",
+              "Description": "Low mist close to the ground. Lasts one weather spell, then the climate takes over (it stays put on Manual only)."
+            },
+            {
+              "Id": "a1ws_wx_fog",
+              "Name": "Set Fog",
+              "Type": "event_button",
+              "Description": "Fog that hides the distance. Lasts one weather spell, then the climate takes over (it stays put on Manual only)."
+            },
+            {
+              "Id": "a1ws_wx_heavy_fog",
+              "Name": "Set Heavy Fog",
+              "Type": "event_button",
+              "Description": "Thick fog; you can barely see across a clearing. Lasts one weather spell, then the climate takes over (it stays put on Manual only)."
+            }
+          ]
+        },
+        {
+          "SectionId": "effects",
+          "SectionName": "Weather Effects",
+          "Settings": [
+            {
+              "Id": "a1ws_weather_sounds",
+              "Name": "Weather sounds",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Rain and wind sounds outdoors."
+            },
+            {
+              "Id": "a1ws_lightning",
+              "Name": "Lightning",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Lightning flashes during storms."
+            },
+            {
+              "Id": "a1ws_thunder",
+              "Name": "Thunder",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Thunder during storms, louder for close strikes."
+            }
+          ]
+        },
+        {
+          "SectionId": "rain_effects",
+          "SectionName": "Rain Effects",
+          "Settings": [
+            {
+              "Id": "a1ws_puddles",
+              "Name": "Puddles",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "Rain leaves puddles (real water) around everyone outside. They only dry when it is not raining, there is no mist or fog, and it is dawn, morning, day or afternoon."
+            },
+            {
+              "Id": "a1ws_puddle_amount",
+              "Name": "Most puddles at once",
+              "Type": "slider_int",
+              "Default": 40,
+              "Description": "How many puddles can exist at the same time. When the limit is reached, the puddle furthest from you dries so new ones can form where you are.",
+              "Options": {
+                "Min": 0,
+                "Max": 80
+              }
+            },
+            {
+              "Id": "a1ws_rain_wet",
+              "Name": "Heavy rain makes everyone Wet",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "In Heavy Rain and Storms, everyone outside gets the game's own Wet condition: resistant to fire, double damage from lightning and cold, and held torches go out."
+            },
+            {
+              "Id": "a1ws_torches_out",
+              "Name": "Rain puts out torches",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "In Rain, Heavy Rain and Storms, torches carried outside go out. Drizzle does not."
+            },
+            {
+              "Id": "a1ws_fires_out",
+              "Name": "Heavy rain puts out fires",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "In Heavy Rain and Storms, burning ground outside is put out (water is poured on it) and braziers, campfires, bowls and wall torches outside go out. Those stay out until someone relights them or you take a short or long rest. Puzzle fires are never touched."
+            },
+            {
+              "Id": "a1ws_strikes",
+              "Name": "Lightning strikes",
+              "Type": "checkbox",
+              "Default": true,
+              "Description": "During Storms, lightning can strike creatures outside near you, as in the original Baldur's Gate games. Never during dialogue or cutscenes, never at camp, and it never makes anyone hostile."
+            },
+            {
+              "Id": "a1ws_strike_targets",
+              "Name": "Who lightning can hit",
+              "Type": "enum",
+              "Default": "Anyone outside",
+              "Description": "Anyone outside: any creature outside near you, except story-important characters, children and traders. Only my party: only your party members.",
+              "Options": {
+                "Choices": [
+                  "Anyone outside",
+                  "Only my party"
+                ]
+              }
+            },
+            {
+              "Id": "a1ws_strike_minutes",
+              "Name": "Minutes between strikes",
+              "Type": "slider_int",
+              "Default": 3,
+              "Description": "On average, how many minutes of storm pass between lightning strikes near you.",
+              "Options": {
+                "Min": 1,
+                "Max": 30
+              }
+            },
+            {
+              "Id": "a1ws_strike_damage",
+              "Name": "Lightning damage",
+              "Type": "enum",
+              "Default": "2d6",
+              "Description": "Lightning damage of a strike. Wet creatures take double damage from lightning.",
+              "Options": {
+                "Choices": [
+                  "2d6",
+                  "3d6",
+                  "4d8",
+                  "4d10"
+                ]
+              }
+            },
+            {
+              "Id": "a1ws_strike_combat",
+              "Name": "Lightning during combat",
+              "Type": "checkbox",
+              "Default": false,
+              "Description": "Allow strikes while a fight is going on. Off by default so a storm never decides a battle."
+            }
+          ]
+        },
+        {
+          "SectionId": "tools",
+          "SectionName": "Tools",
+          "Settings": [
+            {
+              "Id": "a1ws_where_am_i",
+              "Name": "Where am I?",
+              "Type": "event_button",
+              "Description": "Shows whether the game thinks you are outside (rain reaches you) or inside, with your position. If a spot is wrong, send me the position and it can be fixed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

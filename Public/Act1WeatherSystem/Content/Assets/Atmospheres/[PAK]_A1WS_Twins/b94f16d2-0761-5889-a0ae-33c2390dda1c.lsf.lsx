@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="8" revision="0" build="200" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="LightingBank">
+		<node id="LightingBank">
+			<children>
+				<node id="Resource">
+					<attribute id="DisplayName" type="TranslatedString" handle="ls::TranslatedStringRepository::s_HandleUnknown" version="0" />
+					<attribute id="ForGameMaster" type="bool" value="False" />
+					<attribute id="GMSubSection" type="TranslatedString" handle="ls::TranslatedStringRepository::s_HandleUnknown" version="0" />
+					<attribute id="ID" type="FixedString" value="b94f16d2-0761-5889-a0ae-33c2390dda1c" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="A1WS_A_LTN_menuscreen_Campfire_A_Night" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855895" />
+					<children>
+						<node id="Lighting">
+							<children>
+								<node id="SSAOSettings">
+									<attribute id="Bias" type="float" value="0.2" />
+									<attribute id="DirectLightInfluence" type="float" value="0.5" />
+									<attribute id="Enabled" type="bool" value="True" />
+									<attribute id="Intensity" type="float" value="1.51" />
+									<attribute id="Radius" type="float" value="2" />
+								</node>
+								<node id="SkyLight">
+									<attribute id="Color" type="fvec3" value="0.4235294 0.6078432 0.9058824" />
+									<attribute id="Intensity" type="float" value="50" />
+									<attribute id="SkydomeEnabled" type="bool" value="True" />
+									<attribute id="SkydomeTex" type="FixedString" value="80c31eb1-01dd-2678-8b50-c834776f430c" />
+								</node>
+								<node id="Sun">
+									<attribute id="CascadeCount" type="uint8" value="4" />
+									<attribute id="CascadeSpread" type="float" value="0.35" />
+									<attribute id="LightDistance" type="float" value="100" />
+									<attribute id="LightSize" type="float" value="0.53" />
+									<attribute id="Pitch" type="float" value="46" />
+									<attribute id="ShadowBias" type="float" value="0.05" />
+									<attribute id="ShadowEnabled" type="bool" value="True" />
+									<attribute id="ShadowFade" type="float" value="0.1" />
+									<attribute id="ShadowFarPlane" type="float" value="35" />
+									<attribute id="ShadowHeavilyObscured" type="bool" value="True" />
+									<attribute id="ShadowNearPlane" type="float" value="0.1" />
+									<attribute id="SunColor" type="fvec3" value="0.9215686 0.972549 1" />
+									<attribute id="SunIntensity" type="float" value="50" />
+									<attribute id="Yaw" type="float" value="329" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

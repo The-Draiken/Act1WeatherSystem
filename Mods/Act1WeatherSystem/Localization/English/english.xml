@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<contentList xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <content contentuid="h00000000000000000000000000000011" version="1">Within Environment: Daylight Period</content>
+  <content contentuid="h00000000000000000000000000000012" version="1">Hidden environmental marker for the daylight portion of the Act 1 Weather System lighting cycle.</content>
+  <content contentuid="h00000000000000000000000000000013" version="1">Within Environment: Nightfall Period</content>
+  <content contentuid="h00000000000000000000000000000014" version="1">Hidden environmental marker for the nightfall portion of the Act 1 Weather System lighting cycle.</content>
+  <content contentuid="h00000000000000000000000000000015" version="1">Within Environment: Night Sky Period</content>
+  <content contentuid="h00000000000000000000000000000016" version="1">Hidden environmental marker for the night sky portion of the Act 1 Weather System lighting cycle.</content>
+  <content contentuid="h00000000000000000000000000000017" version="1">Within Environment: Darkness Period</content>
+  <content contentuid="h00000000000000000000000000000018" version="1">Hidden environmental marker for the darker atmosphere portion of the Act 1 Weather System lighting cycle.</content>
+  <content contentuid="h00000000000000000000000000000019" version="1">Within Environment: Dawn Period</content>
+  <content contentuid="h00000000000000000000000000000020" version="1">Hidden environmental marker for the dawn portion of the Act 1 Weather System lighting cycle.</content>
+  <content contentuid="h00000000000000000000000000000021" version="1">Within Environment: Deep Night Period</content>
+  <content contentuid="h00000000000000000000000000000022" version="1">Hidden environmental marker for the deep night portion of the Act 1 Weather System lighting cycle.</content>
+  <content contentuid="h00000000000000000000000000000023" version="1">Within Environment: Early Morning Period</content>
+  <content contentuid="h00000000000000000000000000000024" version="1">Hidden environmental marker for the early morning portion of the Act 1 Weather System lighting cycle.</content>
+  <content contentuid="h00000000000000000000000000000025" version="1">Within Environment: Dry Weather Period</content>
+  <content contentuid="h00000000000000000000000000000026" version="1">Hidden environmental marker for the dry portion of the Act 1 Weather System weather cycle.</content>
+  <content contentuid="h00000000000000000000000000000027" version="1">Within Environment: Rainfall Period</content>
+  <content contentuid="h00000000000000000000000000000028" version="1">Hidden environmental marker for the rainfall portion of the Act 1 Weather System weather cycle.</content>
+  <content contentuid="h00000000000000000000000000000029" version="1">Within Environment: Nightfall</content>
+  <content contentuid="h00000000000000000000000000000030" version="1">Hidden compatibility marker for any Act 1 Weather System night visual condition.</content>
+  <content contentuid="h00000000000000000000000000000031" version="1">Within Environment: Night Sky</content>
+  <content contentuid="h00000000000000000000000000000032" version="1">Hidden compatibility marker for the Act 1 Weather System night sky condition.</content>
+  <content contentuid="h00000000000000000000000000000033" version="1">Within Environment: Darkness</content>
+  <content contentuid="h00000000000000000000000000000034" version="1">Hidden compatibility marker for the Act 1 Weather System dark atmosphere condition.</content>
+  <content contentuid="h00000000000000000000000000000035" version="1">Within Environment: Deep Night</content>
+  <content contentuid="h00000000000000000000000000000036" version="1">Hidden compatibility marker for the Act 1 Weather System deep night condition.</content>
+  <content contentuid="h00000000000000000000000000000037" version="1">Within Environment: Early Morning</content>
+  <content contentuid="h00000000000000000000000000000038" version="1">Hidden compatibility marker for the Act 1 Weather System early morning condition.</content>
+  <content contentuid="h00000000000000000000000000000039" version="1">Within Environment: Daylight</content>
+  <content contentuid="h00000000000000000000000000000040" version="1">Hidden compatibility marker for the Act 1 Weather System daylight condition.</content>
+  <content contentuid="h00000000000000000000000000000041" version="1">Within Environment: Dawn</content>
+  <content contentuid="h00000000000000000000000000000042" version="1">Hidden compatibility marker for the Act 1 Weather System dawn condition.</content>
+  <content contentuid="h00000000000000000000000000000043" version="1">Within Environment: Dry Weather</content>
+  <content contentuid="h00000000000000000000000000000044" version="1">Hidden compatibility marker for the Act 1 Weather System dry weather condition.</content>
+  <content contentuid="h00000000000000000000000000000045" version="1">Within Environment: Rainfall</content>
+  <content contentuid="h00000000000000000000000000000046" version="1">Hidden compatibility marker for the Act 1 Weather System rainfall condition.</content>
+  <content contentuid="h00000000000000000000000000000047" version="1">Struck by Lightning</content>
+  <content contentuid="h00000000000000000000000000000048" version="1">Hit by a bolt of lightning from the storm.</content>
+</contentList>

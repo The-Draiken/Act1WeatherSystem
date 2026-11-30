@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="8" revision="0" build="200" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="LightingBank">
+		<node id="LightingBank">
+			<children>
+				<node id="Resource">
+					<attribute id="DisplayName" type="TranslatedString" handle="ls::TranslatedStringRepository::s_HandleUnknown" version="0" />
+					<attribute id="ForGameMaster" type="bool" value="False" />
+					<attribute id="GMSubSection" type="TranslatedString" handle="ls::TranslatedStringRepository::s_HandleUnknown" version="0" />
+					<attribute id="ID" type="FixedString" value="11b127d8-439d-5dc1-b46b-9f7bb4bec9a8" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="A1WS_B_LTN_WLD_RangerCamp_J_Main" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115188075855944" />
+					<children>
+						<node id="Lighting">
+							<children>
+								<node id="SSAOSettings">
+									<attribute id="Bias" type="float" value="0.06" />
+									<attribute id="DirectLightInfluence" type="float" value="1" />
+									<attribute id="Enabled" type="bool" value="True" />
+									<attribute id="Intensity" type="float" value="1" />
+									<attribute id="Radius" type="float" value="1" />
+								</node>
+								<node id="SkyLight">
+									<attribute id="Color" type="fvec3" value="0.9294118 0.9490196 1" />
+									<attribute id="Intensity" type="float" value="20000" />
+									<attribute id="SkydomeEnabled" type="bool" value="True" />
+									<attribute id="SkydomeTex" type="FixedString" value="c918a614-067c-9028-3aa2-0fe1cc9822b1" />
+								</node>
+								<node id="Sun">
+									<attribute id="CascadeCount" type="uint8" value="4" />
+									<attribute id="CascadeSpread" type="float" value="0.3568965" />
+									<attribute id="LightDistance" type="float" value="100" />
+									<attribute id="LightSize" type="float" value="0.6484375" />
+									<attribute id="Pitch" type="float" value="45" />
+									<attribute id="ShadowBias" type="float" value="0.1046875" />
+									<attribute id="ShadowEnabled" type="bool" value="True" />
+									<attribute id="ShadowFade" type="float" value="0.09999999" />
+									<attribute id="ShadowFarPlane" type="float" value="60" />
+									<attribute id="ShadowNearPlane" type="float" value="0.1" />
+									<attribute id="ShadowObscurity" type="uint8" value="1" />
+									<attribute id="SunColor" type="fvec3" value="1 0.945098 0.8823529" />
+									<attribute id="SunIntensity" type="float" value="90000" />
+									<attribute id="SunlightObscurity" type="uint8" value="0" />
+									<attribute id="Yaw" type="float" value="349" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

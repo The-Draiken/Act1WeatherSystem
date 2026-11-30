@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="8" revision="0" build="200" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="LightingBank">
+		<node id="LightingBank">
+			<children>
+				<node id="Resource">
+					<attribute id="DisplayName" type="TranslatedString" handle="ls::TranslatedStringRepository::s_HandleUnknown" version="0" />
+					<attribute id="ID" type="FixedString" value="c33781e3-524d-559a-812b-60e1e1c30591" />
+					<attribute id="Localized" type="bool" value="False" />
+					<attribute id="Name" type="LSString" value="A1WS_A_LTN_GLO_Cambion_A_Trailer" />
+					<attribute id="_OriginalFileVersion_" type="int64" value="144115200960758162" />
+					<children>
+						<node id="Lighting">
+							<attribute id="TimelineFogOverride" type="bool" value="False" />
+							<children>
+								<node id="Fog">
+									<attribute id="Phase" type="float" value="0.25" />
+									<attribute id="RenderDistance" type="float" value="1000" />
+									<children>
+										<node id="FogLayer0">
+											<attribute id="Albedo" type="fvec3" value="1 0.7568628 0.4078431" />
+											<attribute id="Density0" type="float" value="0.01" />
+											<attribute id="Density1" type="float" value="0.005" />
+											<attribute id="Enabled" type="bool" value="True" />
+											<attribute id="Height0" type="float" value="40" />
+											<attribute id="Height1" type="float" value="100" />
+											<attribute id="NoiseCoverage" type="float" value="1" />
+											<attribute id="NoiseFrequency" type="fvec3" value="0.01 0.01 0.01" />
+											<attribute id="NoiseRotation" type="fvec3" value="0 0 0" />
+											<attribute id="NoiseWind" type="fvec3" value="0 0 0" />
+										</node>
+										<node id="FogLayer1">
+											<attribute id="Albedo" type="fvec3" value="1 1 1" />
+											<attribute id="Density0" type="float" value="0.1" />
+											<attribute id="Density1" type="float" value="0.0001" />
+											<attribute id="Enabled" type="bool" value="False" />
+											<attribute id="Height0" type="float" value="0" />
+											<attribute id="Height1" type="float" value="50" />
+											<attribute id="NoiseCoverage" type="float" value="1" />
+											<attribute id="NoiseFrequency" type="fvec3" value="0.01 0.01 0.01" />
+											<attribute id="NoiseRotation" type="fvec3" value="0 0 0" />
+											<attribute id="NoiseWind" type="fvec3" value="0 0 0" />
+										</node>
+									</children>
+								</node>
+								<node id="SSAOSettings">
+									<attribute id="Bias" type="float" value="0.16" />
+									<attribute id="DirectLightInfluence" type="float" value="1" />
+									<attribute id="Enabled" type="bool" value="True" />
+									<attribute id="Intensity" type="float" value="1.23" />
+									<attribute id="Radius" type="float" value="1" />
+								</node>
+								<node id="SkyLight">
+									<attribute id="Color" type="fvec3" value="1 1 1" />
+									<attribute id="Intensity" type="float" value="1000" />
+									<attribute id="Kelvin" type="float" value="6445.896" />
+									<attribute id="PhysicalModel" type="int32" value="2" />
+									<attribute id="ScatteringEnabled" type="bool" value="False" />
+									<attribute id="ScatteringIntensity" type="float" value="50" />
+									<attribute id="ScatteringSunIntensity" type="float" value="4200" />
+									<attribute id="SkydomeEnabled" type="bool" value="True" />
+									<attribute id="SkydomeTex" type="FixedString" value="8b1d7ca0-947c-8620-45d5-24a2a41766e2" />
+									<attribute id="UseTemperature" type="bool" value="False" />
+								</node>
+								<node id="Sun">
+									<attribute id="CascadeCount" type="uint8" value="3" />
+									<attribute id="CascadeSpread" type="float" value="0.68" />
+									<attribute id="Kelvin" type="float" value="6445.896" />
+									<attribute id="LightDistance" type="float" value="100" />
+									<attribute id="LightSize" type="float" value="0.5338983" />
+									<attribute id="Pitch" type="float" value="35" />
+									<attribute id="ShadowBias" type="float" value="0.05" />
+									<attribute id="ShadowEnabled" type="bool" value="True" />
+									<attribute id="ShadowFade" type="float" value="0.3" />
+									<attribute id="ShadowFarPlane" type="float" value="35" />
+									<attribute id="ShadowNearPlane" type="float" value="0.1" />
+									<attribute id="ShadowObscurity" type="uint8" value="1" />
+									<attribute id="SunColor" type="fvec3" value="1 0.7568628 0.4078431" />
+									<attribute id="SunIntensity" type="float" value="1" />
+									<attribute id="SunlightObscurity" type="uint8" value="0" />
+									<attribute id="UseTemperature" type="bool" value="False" />
+									<attribute id="Yaw" type="float" value="48" />
+								</node>
+								<node id="TimelineFog">
+									<attribute id="Phase" type="float" value="0.5" />
+									<attribute id="RenderDistance" type="float" value="1000" />
+									<children>
+										<node id="FogLayer0">
+											<attribute id="Albedo" type="fvec3" value="1 1 1" />
+											<attribute id="Density0" type="float" value="0.1" />
+											<attribute id="Density1" type="float" value="0.0001" />
+											<attribute id="Enabled" type="bool" value="False" />
+											<attribute id="Height0" type="float" value="0" />
+											<attribute id="Height1" type="float" value="50" />
+											<attribute id="NoiseCoverage" type="float" value="1" />
+											<attribute id="NoiseFrequency" type="fvec3" value="0.01 0.01 0.01" />
+											<attribute id="NoiseRotation" type="fvec3" value="0 0 0" />
+											<attribute id="NoiseWind" type="fvec3" value="0 0 0" />
+										</node>
+										<node id="FogLayer1">
+											<attribute id="Albedo" type="fvec3" value="1 1 1" />
+											<attribute id="Density0" type="float" value="0.1" />
+											<attribute id="Density1" type="float" value="0.0001" />
+											<attribute id="Enabled" type="bool" value="False" />
+											<attribute id="Height0" type="float" value="0" />
+											<attribute id="Height1" type="float" value="50" />
+											<attribute id="NoiseCoverage" type="float" value="1" />
+											<attribute id="NoiseFrequency" type="fvec3" value="0.01 0.01 0.01" />
+											<attribute id="NoiseRotation" type="fvec3" value="0 0 0" />
+											<attribute id="NoiseWind" type="fvec3" value="0 0 0" />
+										</node>
+									</children>
+								</node>
+								<node id="VolumetricCloudsSettings">
+									<attribute id="AmbientLightFactor" type="float" value="0.2428572" />
+									<attribute id="BackwardScatteringG" type="float" value="-0.5" />
+									<attribute id="BaseColor" type="fvec3" value="1 0.4039216 0.2941177" />
+									<attribute id="BottomFade" type="float" value="0.3" />
+									<attribute id="ConeRadius" type="float" value="0.08" />
+									<attribute id="CoverageEndDistance" type="float" value="1" />
+									<attribute id="CoverageOffset" type="fvec2" value="0 0" />
+									<attribute id="CoverageStartDistance" type="float" value="0.3" />
+									<attribute id="CoverageTexResourceGUID" type="FixedString" value="2c5c77a2-c32a-1074-9e06-94ac649b6eab" />
+									<attribute id="CoverageWindSpeed" type="float" value="0" />
+									<attribute id="DarkOutline" type="float" value="1" />
+									<attribute id="Density" type="float" value="1" />
+									<attribute id="DetailScale" type="float" value="8" />
+									<attribute id="Distortion" type="float" value="0.45" />
+									<attribute id="DistortionScale" type="float" value="0.5" />
+									<attribute id="Enabled" type="bool" value="False" />
+									<attribute id="EndHeight" type="float" value="4000" />
+									<attribute id="ErosionEdgeSize" type="float" value="0.5" />
+									<attribute id="ForwardScatteringG" type="float" value="0.69" />
+									<attribute id="HorizonDistance" type="float" value="35000" />
+									<attribute id="HorizonFade" type="float" value="1" />
+									<attribute id="Intensity" type="float" value="5000" />
+									<attribute id="LODDistance" type="float" value="0.3" />
+									<attribute id="SampleScalar" type="float" value="1" />
+									<attribute id="SampleThreshold" type="float" value="0.05" />
+									<attribute id="ShadowFactor" type="float" value="0.5" />
+									<attribute id="StartHeight" type="float" value="1500" />
+									<attribute id="SunLightFactor" type="float" value="0.1031746" />
+									<attribute id="SunRayLength" type="float" value="0.08" />
+									<attribute id="TopColor" type="fvec3" value="0.509804 0.227451 0.227451" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>

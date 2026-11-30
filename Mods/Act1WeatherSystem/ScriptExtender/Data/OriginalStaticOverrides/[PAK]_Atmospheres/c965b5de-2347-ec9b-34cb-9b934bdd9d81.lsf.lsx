@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<save>
+	<version major="4" minor="7" revision="1" build="3" lslib_meta="v1,bswap_guids,lsf_keys_adjacency" />
+	<region id="AtmosphereBank">
+		<node id="AtmosphereBank">
+			<children>
+				<node id="Resource">
+					<attribute id="ID" type="FixedString" value="c965b5de-2347-ec9b-34cb-9b934bdd9d81" />
+					<attribute id="Name" type="LSString" value="ATM_Default_EV13_NoonVeryCloudy_Interior_000" />
+					<children>
+						<node id="Atmosphere">
+							<attribute id="WindDirection" type="float" value="27" />
+							<attribute id="WindSpeed" type="float" value="2" />
+							<attribute id="ClothWindSpeed" type="float" value="0" />
+							<attribute id="ClothWindVariance" type="float" value="0" />
+							<attribute id="ClothMainWindSpeed" type="float" value="3" />
+							<attribute id="ClothMainWindFrequency" type="float" value="3" />
+							<attribute id="ClothWindDirectionOffsetFrequency" type="float" value="1" />
+							<attribute id="ClothMaxWindDirectionOffset" type="float" value="45" />
+							<attribute id="EnvironmentEffectGlobalEnabled" type="bool" value="True" />
+							<attribute id="EnvironmentEffectEnabled" type="bool" value="False" />
+							<attribute id="EnvironmentEffectEnabled1" type="bool" value="False" />
+							<attribute id="EnvironmentEffectEnabled2" type="bool" value="False" />
+							<attribute id="EnvironmentEffectEnabled3" type="bool" value="False" />
+							<attribute id="EnvironmentEffectEnabledForTimeline" type="bool" value="True" />
+							<attribute id="EnvironmentEffectEnabledForTimeline1" type="bool" value="True" />
+							<attribute id="EnvironmentEffectEnabledForTimeline2" type="bool" value="True" />
+							<attribute id="EnvironmentEffectEnabledForTimeline3" type="bool" value="True" />
+							<attribute id="EnvironmentEffect" type="FixedString" value="VFX_Environment_Rain_Water_Normal_Atmosphere_01" />
+							<attribute id="EnvironmentEffect1" type="FixedString" value="" />
+							<attribute id="EnvironmentEffect2" type="FixedString" value="" />
+							<attribute id="EnvironmentEffect3" type="FixedString" value="" />
+							<attribute id="EnvironmentEffectOffset" type="float" value="0" />
+							<attribute id="EnvironmentEffectOffset1" type="float" value="0" />
+							<attribute id="EnvironmentEffectOffset2" type="float" value="0" />
+							<attribute id="EnvironmentEffectOffset3" type="float" value="0" />
+							<attribute id="LocalLightSourceEnabled" type="bool" value="True" />
+							<attribute id="LocalLightSourceOverrideSettings" type="bool" value="True" />
+							<attribute id="LocalLightSourceColor" type="fvec3" value="1 1 1" />
+							<attribute id="LocalLightSourceIntensity" type="float" value="0" />
+							<attribute id="TimelineAutomaticLightingDefaultSetup" type="guid" value="00000000-0000-0000-0000-000000000000" />
+							<attribute id="InheritanceFlags" type="uint32" value="62944" />
+							<attribute id="TimelineAutomaticLightingDisableFlip" type="bool" value="False" />
+							<attribute id="CharacterLightSetup" type="guid" value="fbccfd23-60a5-4394-89e2-070d91387a10" />
+							<children>
+								<node id="PostProcessing">
+									<attribute id="LensFlareEnabled" type="bool" value="False" />
+									<attribute id="LensFlareTreshold" type="float" value="4.67" />
+									<attribute id="LensFlareIntensity" type="float" value="0.01" />
+									<attribute id="LensFlareGhostDispersal" type="float" value="0.12" />
+									<attribute id="LensFlareHaloWidth" type="float" value="0.69" />
+									<attribute id="LensFlareChromaticDistortion" type="float" value="0.89" />
+									<attribute id="DOFNearOnly" type="bool" value="True" />
+									<attribute id="DOFAperature" type="float" value="1.56" />
+									<attribute id="Bloom" type="bool" value="False" />
+									<attribute id="Threshold" type="float" value="0.75" />
+									<attribute id="Amount" type="float" value="0.25" />
+									<attribute id="GodRays" type="bool" value="True" />
+									<attribute id="GodRaysRayIntensity" type="float" value="0.25" />
+									<attribute id="GodRaysPower" type="float" value="4" />
+									<attribute id="GodRaysThreshold" type="float" value="0" />
+									<attribute id="ToneMapHighlightsFixAmount" type="float" value="0.6" />
+									<attribute id="WhiteBalanceTemperature" type="float" value="10138.94" />
+									<attribute id="WhiteBalanceTint" type="float" value="-0.043305315" />
+									<attribute id="GradingLutEnabled" type="bool" value="False" />
+									<attribute id="GradingLut" type="FixedString" value="" />
+									<attribute id="Vignette" type="bool" value="False" />
+									<attribute id="VignetteColor" type="fvec3" value="0 0 0" />
+									<attribute id="VignetteIntensity" type="float" value="0.5" />
+									<attribute id="VignettePower" type="float" value="7" />
+									<children>
+										<node id="ExposureSettings">
+											<children>
+												<node id="Object">
+													<attribute id="Exposure" type="bool" value="True" />
+													<attribute id="ExposureMin" type="float" value="12" />
+													<attribute id="ExposureMax" type="float" value="13.5" />
+													<attribute id="ExposureCompensation" type="float" value="0" />
+													<attribute id="ExposureMinPercentile" type="float" value="0.05" />
+													<attribute id="ExposureMaxPercentile" type="float" value="0.95" />
+													<attribute id="ExposureMeteringMode" type="int32" value="0" />
+												</node>
+											</children>
+										</node>
+										<node id="ExposureSettings">
+											<children>
+												<node id="Object">
+													<attribute id="Exposure" type="bool" value="True" />
+													<attribute id="ExposureMin" type="float" value="12" />
+													<attribute id="ExposureMax" type="float" value="13.5" />
+													<attribute id="ExposureCompensation" type="float" value="0" />
+													<attribute id="ExposureMinPercentile" type="float" value="0.05" />
+													<attribute id="ExposureMaxPercentile" type="float" value="0.95" />
+													<attribute id="ExposureMeteringMode" type="int32" value="0" />
+												</node>
+											</children>
+										</node>
+										<node id="NewColorCorrection">
+											<attribute id="LutBlendFactors" type="fvec2" value="1 0.5" />
+											<attribute id="LutApplyMode" type="int32" value="1" />
+											<attribute id="Saturation" type="float" value="0.78847355" />
+											<attribute id="Hue" type="float" value="-4.4859815" />
+											<attribute id="Contrast" type="float" value="0.9006231" />
+											<attribute id="Pivot" type="float" value="0.89719623" />
+											<attribute id="Shadows" type="float" value="-3.6383178" />
+											<attribute id="Highlights" type="float" value="-3.7383177" />
+											<children>
+												<node id="GlobalRange">
+													<attribute id="XYOffset" type="fvec2" value="0 0" />
+													<attribute id="Saturation" type="float" value="1" />
+													<attribute id="ExposureShift" type="float" value="-1.125" />
+												</node>
+												<node id="DarkRange">
+													<attribute id="XYOffset" type="fvec2" value="0 0" />
+													<attribute id="Saturation" type="float" value="1" />
+													<attribute id="ExposureShift" type="float" value="0" />
+												</node>
+												<node id="ShadowRange">
+													<attribute id="XYOffset" type="fvec2" value="0 0" />
+													<attribute id="Saturation" type="float" value="1" />
+													<attribute id="ExposureShift" type="float" value="0" />
+												</node>
+												<node id="MidtonesRange">
+													<attribute id="XYOffset" type="fvec2" value="0 0" />
+													<attribute id="Saturation" type="float" value="1" />
+													<attribute id="ExposureShift" type="float" value="0" />
+												</node>
+												<node id="HighlightRange">
+													<attribute id="XYOffset" type="fvec2" value="0 0" />
+													<attribute id="Saturation" type="float" value="1" />
+													<attribute id="ExposureShift" type="float" value="0" />
+												</node>
+												<node id="SpecularRange">
+													<attribute id="XYOffset" type="fvec2" value="0 0" />
+													<attribute id="Saturation" type="float" value="1" />
+													<attribute id="ExposureShift" type="float" value="0" />
+												</node>
+											</children>
+										</node>
+									</children>
+								</node>
+								<node id="Camera">
+									<attribute id="NearPlane" type="float" value="0.1" />
+									<attribute id="FarPlane" type="float" value="200" />
+								</node>
+							</children>
+						</node>
+					</children>
+				</node>
+			</children>
+		</node>
+	</region>
+</save>
